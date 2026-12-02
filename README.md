@@ -1,4 +1,4 @@
-# Mauritanie : décisions du Conseil constitutionnel (privé)
+# Mauritanie : décisions du Conseil constitutionnel
 
 Décisions, avis et délibérations du Conseil constitutionnel de la République islamique de Mauritanie, une par
 fichier, en arabe, tels que le Conseil les publie sur son site officiel (conseil-constitutionnel.mr). Un commit par

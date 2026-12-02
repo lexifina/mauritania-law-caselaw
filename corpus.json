@@ -1,0 +1,11 @@
+{
+  "path": "mauritania/national/caselaw",
+  "name": "Case law: Mauritanie : décisions du Conseil constitutionnel (privé)",
+  "language": "fr",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "mr/national/caselaw",
+  "coverage": "67 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
